@@ -12,10 +12,26 @@
 
 Air Hockey is a fast, smooth air hockey game: play the computer at four levels, a friend on the same screen, or two phones over Wi-Fi or Bluetooth with no server. Practice drills, goal replays and match records are built in. No adverts, no account and nothing to buy.
 
-- Play the computer, or a friend on the same screen
-- Play across two phones over Wi-Fi or Bluetooth, with no server
-- Goal replays, match records and fine-tuned mallet control
-- No accounts, no adverts, no tracking
+### Playing
+
+- **Four computer levels:** Rookie, Club, Pro and Elite.
+- **Two players, one screen:** Each player keeps their own finger and their own side of the rink.
+- **Two phones over Wi-Fi:** On the same router or a phone hotspot. Scan the match QR code or type the eight-digit code, and the host approves who joins.
+- **Two phones over Bluetooth:** Pair the phones in Android's settings and play without Wi-Fi.
+
+### Getting better
+
+- **Free practice:** Set up your own shots and place the puck with a double tap.
+- **Drills:** Ten-attempt drills, such as scoring off a long-rail rebound.
+- **Goal replay:** See the last goal again, from the moment the shot was struck.
+- **Records:** Your match totals, kept on your phone, with a Clear history button.
+
+### Comfort
+
+- **Left or right handed:** The controls suit either hand.
+- **Lift the mallet:** Optionally shows the mallet just above your finger so you can see it.
+- **Sound and haptics:** Puck strikes and goals you can hear and feel, each with its own switch.
+- **Share the game:** A two-minute QR code lets a friend nearby download Air Hockey straight from your phone.
 
 ## Download the Air Hockey APK
 
