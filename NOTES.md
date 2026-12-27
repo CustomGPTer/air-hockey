@@ -1,6 +1,8 @@
-## Air Hockey 1.0.7
+## Air Hockey 1.0.8
 
-- New Full screen table setting: the table fills the screen and each player's score sits in a corner of their own half
-- A faint torusapps.com mark on the centre circle
+- Now in eleven languages: English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese.
+- Choose yours in Settings, under Language. Air Hockey starts in English, and Automatic follows your phone's language.
+
+Installs over the earlier version and keeps everything.
 
 Download AirHockey.apk below, or from https://torusapps.com/air-hockey/
