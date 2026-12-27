@@ -32,6 +32,7 @@ Air Hockey is a fast, smooth air hockey game: play the computer at four levels, 
 - **Lift the mallet:** Optionally shows the mallet just above your finger so you can see it.
 - **Sound and haptics:** Puck strikes and goals you can hear and feel, each with its own switch.
 - **Share the game:** A two-minute QR code lets a friend nearby download Air Hockey straight from your phone.
+- **Eleven languages:** English, French, Spanish, German, Italian, Portuguese (Brazil), Russian, Turkish, Hindi, Indonesian and Simplified Chinese. Pick one in Settings > Language, or choose Automatic to follow your phone.
 
 ## Download the Air Hockey APK
 
